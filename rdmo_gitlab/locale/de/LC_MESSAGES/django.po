@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 15:29+0000\n"
+"POT-Creation-Date: 2026-12-16 13:36+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -329,6 +329,16 @@ msgid "Export to %(source_title)s "
 msgstr "Nach %(source_title)s exportieren"
 
 #: templates/plugins/gitlab_export_form.html:12
+#: templates/plugins/gitlab_import_form.html:22
+msgid "For details about this plugin, please refer to the "
+msgstr "Weitere Informationen zu diesem Plugin finden Sie im "
+
+#: templates/plugins/gitlab_export_form.html:12
+#: templates/plugins/gitlab_import_form.html:22
+msgid "user manual"
+msgstr "Handbuch"
+
+#: templates/plugins/gitlab_export_form.html:14
 msgid "Export to GitLab"
 msgstr "Nach GitLab exportieren"
 
@@ -340,6 +350,18 @@ msgstr "Erfolgreicher Export nach %(source_title)s"
 #: templates/plugins/gitlab_export_success.html:14
 msgid "Go to GitLab repository"
 msgstr "Zum GitLab-Repositorium"
+
+#: templates/plugins/gitlab_import_form.html:13
+msgid "Create project from %(source_title)s"
+msgstr "Projekt aus %(source_title)s erstellen"
+
+#: templates/plugins/gitlab_import_form.html:18
+msgid "Import from %(source_title)s"
+msgstr "Aus %(source_title)s importieren"
+
+#: templates/plugins/gitlab_import_form.html:24
+msgid "Import values"
+msgstr "Werte Importieren"
 
 #: templates/plugins/gitlab_import_success.html:12
 #, python-format

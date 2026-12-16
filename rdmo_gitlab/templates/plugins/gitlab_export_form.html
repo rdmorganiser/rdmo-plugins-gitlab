@@ -9,6 +9,8 @@
 
     <h1>{% blocktrans %}Export to {{ source_title }} {% endblocktrans %}</h1>
 
+    <p>{% trans 'For details about this plugin, please refer to the ' %}<a href="https://github.com/rdmorganiser/rdmo-plugins-maus/blob/main/user_manual.md" target="_blank" >{% trans 'user manual' %}</a>.</p>
+
     {% bootstrap_form submit=_('Export to GitLab') %}
 
 {% endblock %}
